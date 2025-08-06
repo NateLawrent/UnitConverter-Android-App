@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="app_title">Length Converter</string>
+    <string name="input_hint">Enter value to convert</string>
+    <string name="to_text">TO</string>
+    <string name="convert_button">Convert</string>
+    <string name="result_placeholder">Result</string>
+
+    <string-array name="length_units">
+        <item>Metre</item>
+        <item>Millimetre</item>
+        <item>Mile</item>
+        <item>Foot</item>
+    </string-array>
+</resources>
